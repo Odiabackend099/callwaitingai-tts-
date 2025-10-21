@@ -1,0 +1,28 @@
+{
+  "name": "callwaitingai-tts",
+  "version": "1.0.0",
+  "description": "CallWaiting AI TTS (Text-to-Speech) Service Implementation",
+  "main": "index.js",
+  "scripts": {
+    "test": "node scripts/test-tts-voice-generation.js",
+    "debug": "node scripts/debug-tts.js",
+    "fix-config": "node scripts/fix-agent-tts-config.js"
+  },
+  "keywords": [
+    "tts",
+    "text-to-speech",
+    "ai",
+    "voice",
+    "callwaiting",
+    "odiadev"
+  ],
+  "author": "ODIADEV AI LTD",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
